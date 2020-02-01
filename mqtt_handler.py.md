@@ -8,9 +8,9 @@ It executes the following main tasks:
 These tasks are described in more detail in the following section:
 
 ## Environment variables
-The advantage of using environment variables is that you can change them via the baleaCloud webinterface to adjust your devices to work with your setup.\
+The advantage of using environment variables is that you can change them via the baleaCloud webinterface to adjust your devices to your network.
 
-There are different types of environment variables. This software uses **Application Environment Variables** and **Device Environment Variables**
+There are different types of environment variables. In this project we use **Application Environment Variables** and **Device Environment Variables**
 
 ### Application Environment Variables
 These apply to every device running the application. Therefore they are useful if you want to specify settings that apply to multiple devices. In our case we only had one robot arm that provided data so we used **Application Environment Variables** to assign most of the mqtt and dashboard settings.
