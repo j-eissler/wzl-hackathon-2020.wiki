@@ -7,7 +7,7 @@ It executes the following main tasks:
 
 These tasks are described in more detail in the following section:
 
-##Environment variables
+## Environment variables
 The advantage of using environment variables is that you can change them via the baleaCloud webinterface. 
 
 There are different types of environment variables. This software uses **Application Environment Variables** and **Device Environment Variables**
