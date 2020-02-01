@@ -19,4 +19,6 @@ Dashboards are what is later available to the customer. We can create new dashbo
 Dashboards can either be newly created or imported. This repository contains a file called `dashboard-template.json` which can be imported to create a basic dashboard.
 [[https://github.com/j-eissler/wzl-hackathon-2020/blob/master/img/thingsboard_5.png]]
 
+With some configuration a dashboard could look something like this:
+[[https://github.com/j-eissler/wzl-hackathon-2020/blob/master/img/thingsboard_6.png]]
 
