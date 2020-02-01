@@ -3,4 +3,5 @@ This will upload the files in your current directory and start a build using the
 _(The files are explained in the README file that you can find in the same directory.)_
 [[https://github.com/j-eissler/wzl-hackathon-2020/blob/master/img/build_1.png]]
 
-
+* Your devices should switch their status to 'Updating' after a short time. This means they are currently downloading and setting up the docker images you just built.
+[[https://github.com/j-eissler/wzl-hackathon-2020/blob/master/img/build_2.png]]
