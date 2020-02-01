@@ -1,0 +1,1 @@
+* First we need to create one or more customers that should later receive machine data over the ThingsBoard dashboard.
