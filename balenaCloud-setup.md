@@ -3,5 +3,5 @@
 [[https://github.com/j-eissler/wzl-hackathon-2020/blob/master/img/app_creation.png]]
 
 * Give the application a name and select your device. 
-(Since we had problems with our _balenaFin_ board we switched to a _Raspberry Pi_. The process is quite similar for both though since the board is based on the _Raspberry Pi_.)
+_(Since we had problems with our balenaFin board we switched to a Raspberry Pi. The process is quite similar for both though since the board is based on the Raspberry Pi.)_
 [[https://github.com/j-eissler/wzl-hackathon-2020/blob/master/img/app_creation_2.png]]
