@@ -13,3 +13,7 @@ _(Since we had problems with our balenaFin board we switched to a Raspberry Pi. 
 
 * After flashing and waiting a few minutes the device will show up in the balenaCloud webinterface.
 [[https://github.com/j-eissler/wzl-hackathon-2020/blob/master/img/app_creation_5.png]]
+
+
+* To create a new docker image for your application you need to install the balena CLI. We'll use it to connect to our balenaCloud and push and build new versions of our application.\
+Official installation instructions: https://github.com/balena-io/balena-cli/blob/master/INSTALL.md
