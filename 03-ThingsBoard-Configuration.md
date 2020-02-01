@@ -15,8 +15,9 @@ _(see wiki page "mqtt_handler.py" on how to use environment variables)_
 
 
 # Dashboards
-Dashboards are what is later available to the customer. We can create new dashboards, customize them and give customers access to certain dashboards.
-Dashboards can either be newly created or imported. This repository contains a file called `dashboard-template.json` which can be imported to create a basic dashboard.
+Dashboards are what is later available to the customer. We can create new dashboards, customize them and give customers access to certain dashboards.\
+Dashboards can either be newly created or imported.\
+_(This repository contains a file called `dashboard-template.json` which can be imported to create a basic dashboard.)_
 [[https://github.com/j-eissler/wzl-hackathon-2020/blob/master/img/thingsboard_5.png]]
 
 With some configuration a dashboard could look something like this:
