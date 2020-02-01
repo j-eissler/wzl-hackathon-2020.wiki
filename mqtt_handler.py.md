@@ -16,4 +16,6 @@ There are different types of environment variables. This software uses **Applica
 These apply to every device running the application. Therefore they are useful if you want to specify settings that apply to multiple devices. In our case we only had one robot arm that provided data so we used **Application Environment Variables** to assign most of the mqtt and dashboard settings.
 
 ### Device Environment Variables
-These only apply to the device that they belong to. They also **override** Application Environment Variables that have **the same name**.
+These only apply to the device that they belong to. They also **override** Application Environment Variables that have **the same name**. Therefore they can be used to change settings that are different for a specific device. We used them to provide the token that is needed to acces the ThingsBoard dashbaord since this token is unique for every device.
+
+Environment Variables can be set from the "Environment Variables" tab in the balenaCloud webinterface.
