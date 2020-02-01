@@ -24,4 +24,4 @@ Installation instructions: https://github.com/balena-io/balena-cli/blob/master/I
 [[https://github.com/j-eissler/wzl-hackathon-2020/blob/master/img/balena_login_1.png]]
 
 * Select `Web authorization` and confirm.
-You should have logged in successfully and you can now start building your new applications.
+You should have logged in successfully and you can now start building your new application.
