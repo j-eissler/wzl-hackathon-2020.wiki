@@ -9,5 +9,5 @@ _(Since we had problems with our balenaFin board we switched to a Raspberry Pi. 
 * Add a new device...
 [[https://github.com/j-eissler/wzl-hackathon-2020/blob/master/img/app_creation_3.png]]
 
-* ... and download the balenaOS image.
+* ... and download the balenaOS image. Instructions on how to flash the image to your device are provided on the right side of the window.
 [[https://github.com/j-eissler/wzl-hackathon-2020/blob/master/img/app_creation_4.png]]
