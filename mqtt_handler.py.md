@@ -23,12 +23,23 @@ Environment Variables can be set from the "Environment Variables" tab in the bal
 
 The mqtt_handler.py script requires the following environment to be set to work properly:
 * mqtt_broker_address\
-IP-Address of the mqtt broker that provides data\
+IP-Address of the mqtt broker that provides data.\
 E.g.: 192.168.1.7
 * mqtt_broker_port\
-Port that the mqtt broker listens on\
+Port that the mqtt broker listens on.\
 Standard: 1883
 * mqtt_broker_topic\
-Topic which this script should subscribe to\
+Topic which this script should subscribe to.\
 E.g. /tracedata
-* thingsbaord_address
+* thingsboard_address\
+IP-Address of the ThingsBoard server.\
+E.g. 192.168.11.37
+* thingsboard_port\
+Port that the ThingsBoard web api listens on.\
+Standard: 9090
+* thingsboard_protocol\
+Protocol that the ThingsBoard webinterface uses.\
+Either 'http' or 'https'
+* thingsboard_update_interval\
+Interval in which mqtt data is sent to ThingsBoard.\
+In Seconds, usually 1 is fast enough.
