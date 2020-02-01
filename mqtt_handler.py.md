@@ -43,7 +43,9 @@ Either 'http' or 'https'
 * **thingsboard_update_interval**\
 Interval in which mqtt data is sent to ThingsBoard.\
 Specified in seconds. Be aware that to many POST request can cause problems with updating your dashboard.
-
+* **thingsboard_token**\
+Token needed to access the ThingsBoard rest api.
+This token is unique to each device.
 
 ## MQTT Client
 The mqtt client is connected to the broker using the environment variables explained above. 
@@ -58,4 +60,4 @@ The function `format_raw_input(raw_mqtt_input)` takes in the string from the var
 This list is then returned and can be used in the next function.
 
 ## Send to Dashboard
-The function `send_to_dashboard(mqtt_output_list)` takes in the formatted list from the previous function, converts it into a .json-file and then sends it to ThingsBoard using the settings specified in the environment variables.
+The function `send_to_dashboard(mqtt_output_list)` takes in the formatted list from the previous function, converts it into a .json-file and then sends it to ThingsBoard using the settings and token specified in the environment variables.
