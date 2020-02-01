@@ -5,3 +5,6 @@ _(The files are explained in the README file that you can find in the same direc
 
 * Your devices should switch their status to 'Updating' after a short time. This means they are currently downloading and setting up the docker images you just built.
 [[https://github.com/j-eissler/wzl-hackathon-2020/blob/master/img/build_2.png]]
+
+* After the update is complete the logs will show that the new container boots up and the application starts working.
+[[https://github.com/j-eissler/wzl-hackathon-2020/blob/master/img/build_3.png]]
