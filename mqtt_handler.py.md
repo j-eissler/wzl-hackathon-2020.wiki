@@ -19,3 +19,4 @@ These apply to every device running the application. Therefore they are useful i
 These only apply to the device that they belong to. They also **override** Application Environment Variables that have **the same name**. Therefore they can be used to change settings that are different for a specific device. We used them to provide the token that is needed to acces the ThingsBoard dashbaord since this token is unique for every device.
 
 Environment Variables can be set from the "Environment Variables" tab in the balenaCloud webinterface.
+[[https://github.com/j-eissler/wzl-hackathon-2020/blob/master/img/environment_variables_1.png]]
