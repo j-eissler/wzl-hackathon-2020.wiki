@@ -1,1 +1,1 @@
-Welcome to the wzl-hackathon-2020 wiki!
+# WZL Hackathon 2020 - Team 1
