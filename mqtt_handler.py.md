@@ -23,4 +23,12 @@ Environment Variables can be set from the "Environment Variables" tab in the bal
 
 The mqtt_handler.py script requires the following environment to be set to work properly:
 * mqtt_broker_address\
-IP-Address of the mqtt broker that provides data, e.g.: 192.168.1.7
+IP-Address of the mqtt broker that provides data\
+E.g.: 192.168.1.7
+* mqtt_broker_port\
+Port that the mqtt broker listens on\
+Standard: 1883
+* mqtt_broker_topic\
+Topic which this script should subscribe to\
+E.g. /tracedata
+* thingsbaord_address
