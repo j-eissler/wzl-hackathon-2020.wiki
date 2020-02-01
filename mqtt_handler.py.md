@@ -60,4 +60,4 @@ The function `format_raw_input(raw_mqtt_input)` takes in the string from the var
 This list is then returned and can be used in the next function.
 
 ## Send to Dashboard
-The function `send_to_dashboard(mqtt_output_list)` takes in the formatted list from the previous function, converts it into a .json-file and then sends it to ThingsBoard using the settings and token specified in the environment variables.
+The function `send_to_dashboard(mqtt_output_list)` takes in the formatted list from the previous function, converts it into a .json-file and then sends it to ThingsBoard via POST request using the settings and token specified in the environment variables.
