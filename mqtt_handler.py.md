@@ -54,7 +54,7 @@ We then use our own loop to control how often we want format the mqtt data and s
 
 
 ## Format Raw Input
-The function `format_raw_input(raw_mqtt_input)` takes in the mqtt string from our robot arm, removes unwanted characters and separates the information segments into a list. This makes it easier to handle them later on.
+The function `format_raw_input(raw_mqtt_input)` takes in the string from the variable `current_mqtt_message`, removes unwanted characters and separates the information segments into a list. This makes it easier to handle them later on.
 This list is then returned and can be used in the next function.
 
 ## Send to Dashboard
