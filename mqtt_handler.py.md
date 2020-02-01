@@ -43,3 +43,6 @@ Either 'http' or 'https'
 * **thingsboard_update_interval**\
 Interval in which mqtt data is sent to ThingsBoard.\
 Specified in seconds. Be aware that to many POST request can cause problems with updating your dashboard.
+
+
+## MQTT Client
