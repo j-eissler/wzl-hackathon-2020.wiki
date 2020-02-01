@@ -18,3 +18,6 @@ _(Since we had problems with our balenaFin board we switched to a Raspberry Pi. 
 * To create a new docker image for your application you need to install the balena CLI. We'll use it to connect to our balenaCloud and push and build new versions of our application.\
 \
 Installation instructions: https://github.com/balena-io/balena-cli/blob/master/INSTALL.md
+
+* Open a PowerShell window and log in using 
+`balena.cmd login`
