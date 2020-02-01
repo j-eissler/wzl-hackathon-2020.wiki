@@ -25,21 +25,21 @@ The mqtt_handler.py script requires the following environment to be set to work 
 * **mqtt_broker_address**\
 IP-Address of the mqtt broker that provides data.\
 E.g.: 192.168.1.7
-* mqtt_broker_port\
+* **mqtt_broker_port**\
 Port that the mqtt broker listens on.\
 Standard: 1883
-* mqtt_broker_topic\
+* **mqtt_broker_topic**\
 Topic which this script should subscribe to.\
 E.g. /tracedata
-* thingsboard_address\
+* **thingsboard_address**\
 IP-Address of the ThingsBoard server.\
 E.g. 192.168.11.37
-* thingsboard_port\
+* **thingsboard_port**\
 Port that the ThingsBoard web api listens on.\
 Standard: 9090
-* thingsboard_protocol\
+* **thingsboard_protocol**\
 Protocol that the ThingsBoard webinterface uses.\
 Either 'http' or 'https'
-* thingsboard_update_interval\
+* **thingsboard_update_interval**\
 Interval in which mqtt data is sent to ThingsBoard.\
 Specified in seconds. Be aware that to many POST request can cause problems with updating your dashboard.
