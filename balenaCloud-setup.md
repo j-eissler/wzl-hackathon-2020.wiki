@@ -21,3 +21,6 @@ Installation instructions: https://github.com/balena-io/balena-cli/blob/master/I
 
 * Open a PowerShell window and log in using 
 `balena.cmd login`
+[[https://github.com/j-eissler/wzl-hackathon-2020/blob/master/img/balena_login_1.png]]
+
+* Select `Web authorization` and confirm.
