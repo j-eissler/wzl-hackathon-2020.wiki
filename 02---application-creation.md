@@ -1,5 +1,5 @@
 * Clone this repository, change into `mqtt_handler` directory and run `balea.cmd push <your_application_name>`.\
-This will upload the files in your current directory and start a build using the provided docker. When you see the unicorn, the build process was successfull.\
+This will upload the files in your current directory and start a build using the provided docker. You have to make sure that you are in the same directory as the `Dockerfile.template` as this is whats tells balena what to build. When you see the unicorn, the build process was successfull.\
 _(The files in this repository are explained in this wiki)_
 [[https://github.com/j-eissler/wzl-hackathon-2020/blob/master/img/build_1.png]]
 
