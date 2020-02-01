@@ -47,7 +47,7 @@ Specified in seconds. Be aware that to many POST request can cause problems with
 
 ## MQTT Client
 The mqtt client is connected to the broker using the environment variables explained above. 
-Then a callback method is specified that gets called whenever the client receives new messages on the subscribed topic. This method stores the raw string received from the broker in the variable `current_mqtt_message`. This allows us to access the latest mqtt message whenever we want instead of having to handle a new message whenever the broker sends one. That way the administrator can set the environment variable `thingsboard_update_interval` to suit his needs while avoiding too much unnecessary traffic.
+Then a callback method is specified that gets called whenever the client receives new messages on the subscribed topic. This method stores the raw string received from the broker in the variable `current_mqtt_message`. This allows us to access the latest mqtt message whenever we want instead of having to handle a new message when the broker sends one. That way the administrator can set the environment variable `thingsboard_update_interval` to suit his needs while avoiding too much unnecessary traffic.
 The command `mqtt_client.loop_start()` enables the mqtt client and lets it listen to all incoming messages on subscribed topics. 
 
 We then use our own loop to control how often we want format the mqtt data and send it to ThingsBoard.
