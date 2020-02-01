@@ -22,4 +22,5 @@ Environment Variables can be set from the "Environment Variables" tab in the bal
 [[https://github.com/j-eissler/wzl-hackathon-2020/blob/master/img/environment_variables_1.png]]
 
 The mqtt_handler.py script requires the following environment to be set to work properly:
-* mqtt_broker_address     IP-Address of the mqtt broker that provides data, e.g.: 192.168.1.7
+* mqtt_broker_address\
+IP-Address of the mqtt broker that provides data, e.g.: 192.168.1.7
