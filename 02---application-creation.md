@@ -1,1 +1,1 @@
-aaaa
+* Clone this repository, change into `mqtt_handler` directory and run `balea.cmd push <your_application_name>`
