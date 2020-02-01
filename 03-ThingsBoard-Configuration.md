@@ -23,12 +23,12 @@ With some configuration a dashboard could look something like this:
 
 
 # Entities
-Data that gets send to ThingsBoard from our application is recognized as `telemetry data`. You can see information about the received `telemetry data` in the `Latest Telemetry` tab in the device menu. 
+Data that gets send to ThingsBoard from our application is recognized as `telemetry data`. You can see information about the received telemetry data in the `Latest Telemetry` tab in the device menu. 
 [[https://github.com/j-eissler/wzl-hackathon-2020/blob/master/img/thingsboard_8.png]]
 
-This `telemetry data` is then stored in an `entity`. This entity can be used to visualize information about our devices by using them in a variety of widgets, e.g. graphs.
+This telemetry data is then stored in an `entity`. This entity can be used to visualize information about our devices by using them in a variety of widgets, e.g. graphs.
 [[https://github.com/j-eissler/wzl-hackathon-2020/blob/master/img/thingsboard_6.png]]
 
-You can select what entity controls what data element of the graph.
+You can select what entity controls what data element of the graph by assigning them to the corresponding datasource.
 [[https://github.com/j-eissler/wzl-hackathon-2020/blob/master/img/thingsboard_7.png]]
 
