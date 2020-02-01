@@ -13,3 +13,4 @@ _(Since we had problems with our balenaFin board we switched to a Raspberry Pi. 
 [[https://github.com/j-eissler/wzl-hackathon-2020/blob/master/img/app_creation_4.png]]
 
 * After flashing and waiting a few minutes the device will show up in the balenaCloud webinterface.
+[[https://github.com/j-eissler/wzl-hackathon-2020/blob/master/img/app_creation_5.png]]
