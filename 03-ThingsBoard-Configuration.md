@@ -25,3 +25,6 @@ With some configuration a dashboard could look something like this:
 # Entities
 Data that gets send to ThingsBoard from our application is stored in an `entity`. This entity can be used to visualize information about our devices by using them in a variety of widgets, e.g. graphs.
 [[https://github.com/j-eissler/wzl-hackathon-2020/blob/master/img/thingsboard_6.png]]
+
+Entites are used as datasources in widgets and therefore control the look of the graph by using their information.
+[[https://github.com/j-eissler/wzl-hackathon-2020/blob/master/img/thingsboard_7.png]]
