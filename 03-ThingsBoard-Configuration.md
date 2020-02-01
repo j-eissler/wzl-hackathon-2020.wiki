@@ -29,5 +29,6 @@ Data that gets send to ThingsBoard from our application is recognized as `teleme
 This `telemetry data` is then stored in an `entity`. This entity can be used to visualize information about our devices by using them in a variety of widgets, e.g. graphs.
 [[https://github.com/j-eissler/wzl-hackathon-2020/blob/master/img/thingsboard_6.png]]
 
-Entites are used as datasources in widgets and therefore control the look of the graph by using their information.
+You can select what entity controls what data element of the graph.
 [[https://github.com/j-eissler/wzl-hackathon-2020/blob/master/img/thingsboard_7.png]]
+
